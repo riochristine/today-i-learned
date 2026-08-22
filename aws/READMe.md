@@ -4,4 +4,4 @@ Notes about Amazon Web Services, cloud infrastructure, and related services.
 
 ## Notes
 
-- ./host-a-static-website-with-amazon-s3.md
+- [Host a Static Website with Amazon S3](./host-a-static-website-with-amazon-s3.md)
