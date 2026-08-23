@@ -4,6 +4,10 @@
 **Learning platform:** AWS Cloud Quest  
 **Course:** Cloud First Steps
 
+## Quest Overview
+
+![AWS Cloud Quest EC2 assignment overview](../assets/aws/ec2-cloud-first-steps.png)
+
 ## Solution Request
 
 The assignment was to move the island's stabilization system from on-premises infrastructure to AWS.
