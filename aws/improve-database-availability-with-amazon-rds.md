@@ -4,9 +4,6 @@
 **Learning platform:** AWS Cloud Quest  
 **Assignment:** Databases in Practice
 
-## Quest Overview
-
-![Databases in practice](../assets/aws/databases-in-practice-quest-overview.png.png)
 
 ## Assignment
 
