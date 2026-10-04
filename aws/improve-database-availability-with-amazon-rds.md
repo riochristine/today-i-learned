@@ -1,6 +1,6 @@
 # Improve Database Availability with Amazon RDS
 
-**Date learned:** October 4, 2026
+**Date learned:** 
 **Learning platform:** AWS Cloud Quest  
 **Assignment:** Databases in Practice
 
