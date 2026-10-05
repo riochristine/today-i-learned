@@ -1,6 +1,7 @@
 # Application Development Concepts
 
 **Date learned:** October 3, 2026 
+
 **Learning platform or course:** COMP 019 - Applications Development and Emerging Technologies
 
 ## What I learned
